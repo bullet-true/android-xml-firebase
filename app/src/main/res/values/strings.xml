@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">MapWithMarkersAndFirebase</string>
+    <string name="title_activity_maps">MapsActivity</string>
+    <string name="landmarks_error">Ошибка загрузки данных: %1$s</string>
+    <string name="landmark_details_error">Ошибка загрузки конкретной метки: %1$s</string>
+    <string name="notification_title">Notification</string>
+    <string name="notifacation_text">The database has been cleared</string>
+</resources>
